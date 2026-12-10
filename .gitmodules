@@ -2,3 +2,4 @@
 	path = Dependency
 	url = ssh://git@github.com/DependencyCodeEditorLand/DependencyTauriDependency.git
 	ignore = all
+	branch = Current
