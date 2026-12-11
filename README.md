@@ -57,7 +57,8 @@
 				</b>
 			</a>
 		</td>
-		<td valign="top" colspan="2"></td>
+		<td valign="top" colspan="2">
+		</td>
 	</tr>
 </table>
 
@@ -128,5 +129,6 @@ This project is funded through
 
 **Project Maintainers:** Source Open
 ([Source/Open@Editor.Land](mailto:Source/Open@Editor.Land)) |
-[GitHub Repository](https://GitHub.Com/DependencyCodeEditorLand/DependencyTauri) |
+[GitHub Repository](https://GitHub.Com/DependencyCodeEditorLand/DependencyTauri)
+|
 [Report an Issue](https://GitHub.Com/DependencyCodeEditorLand/DependencyTauri/issues)
